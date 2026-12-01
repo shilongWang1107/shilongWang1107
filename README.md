@@ -35,7 +35,7 @@ My research focuses on cross-modal analysis, few-shot class-incremental learning
 <strong>AAAI 2027</strong><br>
 </td>
 <td width="64%" valign="middle">
-<p><a href="https://openreview.net/forum?id=zEQh1kd8BP&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2027%2FConference%2FAuthors%23your-submissions)"><strong>StyleDecon: Content-Style Disentangled Adaptation for Cell-Type Deconvolution in Spatial Transcriptomics</strong></p>
+<p><img src="./assets/new_blink.gif" width="40" alt="NEW!"><a href="https://openreview.net/forum?id=zEQh1kd8BP&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DAAAI.org%2F2027%2FConference%2FAuthors%23your-submissions)"><strong>StyleDecon: Content-Style Disentangled Adaptation for Cell-Type Deconvolution in Spatial Transcriptomics</strong></p>
 <p>Xiaofei Liu, Guijie Dao, <strong>Shilong Wang</strong>, Wenwen Min.</p>
 <p>StyleDecon separates cell-type composition signals from domain-specific measurement variation to transfer supervision from synthetic pseudo-spots to spatial transcriptomics data.</p>
 </td>
