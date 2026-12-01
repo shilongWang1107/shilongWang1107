@@ -26,6 +26,20 @@ My research focuses on cross-modal analysis, few-shot class-incremental learning
 
 [Google Scholar](https://scholar.google.com.hk/citations?user=6IzSOykAAAAJ&hl=zh-CN)
 
+## Spatial Transcriptomics
+
+<table>
+<tr>
+<td width="36%" align="center" valign="middle">
+<strong>AAAI 2027</strong><br>Accepted
+</td>
+<td width="64%" valign="middle">
+<p><strong>StyleDecon: Content-Style Disentangled Adaptation for Cell-Type Deconvolution in Spatial Transcriptomics</strong></p>
+<p>StyleDecon separates cell-type composition signals from domain-specific measurement variation to transfer supervision from synthetic pseudo-spots to spatial transcriptomics data.</p>
+</td>
+</tr>
+</table>
+
 ## Cross-Modal Retrieval
 
 <table>
