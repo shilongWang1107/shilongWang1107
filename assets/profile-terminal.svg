@@ -1,30 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="322" viewBox="0 0 800 322" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="488" viewBox="0 0 985 488" role="img" aria-labelledby="title desc">
   <title id="title">Shilong Wang’s terminal profile</title>
-  <desc id="desc">ASCII portrait of Shilong Wang, Ph.D. student at Yunnan University. Research includes spatial transcriptomics and cross-modal analysis. GitHub activity for public, non-fork repositories: 11 projects, 53 stars, and 4 followers.</desc>
+  <desc id="desc">ASCII portrait of Shilong Wang, Ph.D. student at Yunnan University. GitHub activity for public, non-fork repositories: 11 projects, 53 stars, and 4 followers.</desc>
   <style>
-    text { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
-    .name { font-size: 29px; font-weight: 600; fill: #f0f6fc; }
-    .value { font-size: 14px; fill: #ccd9e5; white-space: pre; }
-    .label { font-size: 14px; fill: #edbc8d; }
-    .prompt { font-size: 13px; fill: #96ddc6; }
-    .portrait { fill: #87bdba; }
-    .rule { fill: none; stroke: #2b3d49; }
+    text { font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+    text { font-size: 15.8px; }
+    .portrait { fill: #cdd5e0; }
+    .heading { fill: #dce3ec; font-weight: 600; }
+    .key { fill: #edaa70; }
+    .value { fill: #bbd8f2; }
+    .dots { fill: #748496; }
+    .rule { fill: none; stroke: #738497; stroke-width: 1; }
   </style>
-  <rect x=".5" y=".5" width="799" height="321" rx="11" fill="#101820" stroke="#344451"/>
-  <path d="M12 1H788Q799 1 799 12V39H1V12Q1 1 12 1Z" fill="#18232d"/>
-  <path d="M1 39.5H799" class="rule"/>
-  <text x="23" y="25" class="prompt">shilong@research:~$ profile</text>
-  <text class="portrait" font-size="10.6" xml:space="preserve"><tspan x="29" y="61.0">             .......</tspan><tspan x="29" y="68.0">           ... .. . ....</tspan><tspan x="29" y="75.1">          ..........    .</tspan><tspan x="29" y="82.2">         .............   .</tspan><tspan x="29" y="89.2">        ...::.........:....</tspan><tspan x="29" y="96.2">       ..::++:::::::;;==:...</tspan><tspan x="29" y="103.3">       :::=ox=+++=+*x**o=:..</tspan><tspan x="29" y="110.3">       :.:*xxxxoxx%%xxxo*=.</tspan><tspan x="29" y="117.4">        :+o*ox%#%%%%%xooo*:</tspan><tspan x="29" y="124.4">        ;o*+*oox##%xo**+*o:</tspan><tspan x="29" y="131.5">       *=xoxxxxx%%%xxxxxoo;+</tspan><tspan x="29" y="138.6">       o*xxo*;o%%%%%*=ooxx+o</tspan><tspan x="29" y="145.6">       xoxxx%%%%x%x%%%%xxxox</tspan><tspan x="29" y="152.6">       xox%%###%x%x%###%%ooo</tspan><tspan x="29" y="159.7">       oox%%###x%%xx###%%oo</tspan><tspan x="29" y="166.8">        xo%%##%xx%xx%##%xoo</tspan><tspan x="29" y="173.8">         ox%##%xx%x%%%%%xo</tspan><tspan x="29" y="180.8">         ox%%%%%%%xxx%%%xo</tspan><tspan x="29" y="187.9">          x%%%xooo**x%%%x</tspan><tspan x="29" y="194.9">          oxx%%x%%%%%%%xo</tspan><tspan x="29" y="202.0">           oxx%%%%%%%%xo*</tspan><tspan x="29" y="209.0">           o*o%%%%%%%oooo</tspan><tspan x="29" y="216.1">           oo*oxx%%xooxx%</tspan><tspan x="29" y="223.2">           oooo**oooox%%</tspan><tspan x="29" y="230.2">****oooooooxoxxx%%xx%%##%%%xxooooo*</tspan><tspan x="29" y="237.2">***ooooooxox%oxx%%%%#####%%%%%xoo**</tspan><tspan x="29" y="244.3">****oooxxxox%#xxx%#######%%#%%%%xoo</tspan><tspan x="29" y="251.3">**ooxxxxxxxx%*===x@#####%%#%%%%%%%%</tspan><tspan x="29" y="258.4">oxxxxxxxxxxo;..:::+#####%##%%%%%%%%</tspan><tspan x="29" y="265.4">xxxxxxxx%xo++;::::=o%##%#####%%%%%%</tspan><tspan x="29" y="272.5">xxxxx%x%%xxxx=::;x%%x%%######%%%%%%</tspan><tspan x="29" y="279.5">x%%x%%x%%%%%x;..*#%######%##%%%%%%%</tspan><tspan x="29" y="286.6">xxx%%x%%%%%%+.::=%%%###%%#%%#%%%#%%</tspan><tspan x="29" y="293.6">xx%%%x%%%%%x::::;%%#%%%%#%%%%%%#%%%</tspan></text>
-  <path d="M256 62V293 M284 125H770 M284 257H770" class="rule"/>
-  <text x="284" y="85" class="name">Shilong Wang</text>
-  <text x="284" y="109" class="value">Ph.D. student · Yunnan University</text>
-  <text x="284" y="152" class="label">Research</text>
-  <text x="389" y="152" class="value">Spatial transcriptomics / Cross-modal analysis</text>
-  <text x="389" y="174" class="value">Few-shot class-incremental learning</text>
-  <text x="284" y="203" class="label">Toolchain</text>
-  <text x="389" y="203" class="value">Python / PyTorch / NumPy / LaTeX / Git</text>
-  <text x="284" y="232" class="label">Paper</text>
-  <text x="389" y="232" class="value">StyleDecon · AAAI 2027</text>
-  <text x="284" y="284" class="label">GitHub</text>
-  <text x="389" y="284" class="value">11 projects  ·  53 stars  ·  4 followers</text>
+  <rect width="985" height="488" rx="13" fill="#191f27"/>
+  <text class="portrait" style="font-size: 15.5px" xml:space="preserve"><tspan x="28" y="40.0">              @@@@@@@@@@@@@@</tspan><tspan x="28" y="58.6">           @@@  @@@@@@@@@@@ @@@</tspan><tspan x="28" y="77.2">         @@@@@@@@@@@@@@@@ @@@  @@@</tspan><tspan x="28" y="95.8">        @@@@@X+M@@@@@@@@@MMM##@ @ @</tspan><tspan x="28" y="114.4">        @@@M+lioX+*+x*++/l/o|/XM@@@</tspan><tspan x="28" y="133.0">        @@M+li!!!;i!!!;;:;!!ii|x#@@</tspan><tspan x="28" y="151.6">         %/|/xoli!::::::;il|oo|lx@</tspan><tspan x="28" y="170.2">        *Xil|lillii;::;!illll||l|@+</tspan><tspan x="28" y="188.8">       iloi!!lio+i;!;:!;;/*lll!!|+l|</tspan><tspan x="28" y="207.4">       i!|i;;;:::::!!;!;::::;!!!ll!</tspan><tspan x="28" y="226.0">        ili;::,,,,;!;:!!:,,,,:;!|ll</tspan><tspan x="28" y="244.6">         il!;:,,,;ii;:!i!:,,,:;ili</tspan><tspan x="28" y="263.2">          l!;;:::;;!;:;;;;:::;!il</tspan><tspan x="28" y="281.8">           i;;;;;!iiiiilli;:;;!l</tspan><tspan x="28" y="300.4">           li;!;;!ii!iii!;:;!!l</tspan><tspan x="28" y="319.0">             li!;:::::::::;il|/</tspan><tspan x="28" y="337.6">             ||/l!;;::::;!l|lil!</tspan><tspan x="28" y="356.2">             lll|||llllllll!;;</tspan><tspan x="28" y="374.8">             !iiii!!!!!!!;::  ::</tspan><tspan x="28" y="393.4">/||||||lliiii;;!!i!;:;;:,,,,,,,::;:::;!il||</tspan><tspan x="28" y="412.0">/||lliiiiiiii;::i/o/i,..,,,,,,,::::::::::;!</tspan><tspan x="28" y="430.6">iiiiiii!!!!iiio%@@@M%#o;,,,,,,::,::::::::::</tspan><tspan x="28" y="449.2">!!!!!!!!!;!iloxx@MMM@#+|i;,,::,,,::::::::::</tspan><tspan x="28" y="467.8">!;!!;;!;;;;!!;;lMM@M/;,:;;:::,,,::,::::::::</tspan></text>
+  <text x="460" y="39" class="heading">shilongWang1107</text><path d="M621.2 34H934.0" class="rule"/>
+  <text x="460" y="63" xml:space="preserve"><tspan class="key">Name</tspan><tspan class="dots"> ................................ </tspan><tspan class="value">Shilong Wang</tspan></text>
+  <text x="460" y="87" xml:space="preserve"><tspan class="key">Role</tspan><tspan class="dots"> ............................... </tspan><tspan class="value">Ph.D. student</tspan></text>
+  <text x="460" y="111" xml:space="preserve"><tspan class="key">University</tspan><tspan class="dots"> ..................... </tspan><tspan class="value">Yunnan University</tspan></text>
+  <text x="460" y="135" xml:space="preserve"><tspan class="key">Tools</tspan><tspan class="dots"> ......... </tspan><tspan class="value">Python, PyTorch, NumPy, LaTeX, Git</tspan></text>
+  <text x="460" y="175" class="heading">Research</text><path d="M554.8 170H934.0" class="rule"/>
+  <text x="460" y="199" xml:space="preserve"><tspan class="key">Focus</tspan><tspan class="dots"> .................... </tspan><tspan class="value">Spatial transcriptomics</tspan></text>
+  <text x="460" y="223" xml:space="preserve"><tspan class="key">Focus.ML</tspan><tspan class="dots">  </tspan><tspan class="value">Cross-modal analysis / Few-shot learning</tspan></text>
+  <text x="460" y="247" xml:space="preserve"><tspan class="key">Paper</tspan><tspan class="dots"> ..................... </tspan><tspan class="value">StyleDecon / AAAI 2027</tspan></text>
+  <text x="460" y="287" class="heading">Contact</text><path d="M545.3 282H934.0" class="rule"/>
+  <text x="460" y="311" xml:space="preserve"><tspan class="key">Website</tspan><tspan class="dots"> ................ </tspan><tspan class="value">shilongwang1107.github.io</tspan></text>
+  <text x="460" y="335" xml:space="preserve"><tspan class="key">Email</tspan><tspan class="dots"> .............. </tspan><tspan class="value">wangshilong001107@outlook.com</tspan></text>
+  <text x="460" y="375" class="heading">GitHub Stats</text><path d="M592.7 370H934.0" class="rule"/>
+  <text x="460" y="399" xml:space="preserve"><tspan class="key">Source repos</tspan><tspan class="dots"> .................................. </tspan><tspan class="value">11</tspan></text>
+  <text x="460" y="423" xml:space="preserve"><tspan class="key">Stars</tspan><tspan class="dots"> ......................................... </tspan><tspan class="value">53</tspan></text>
+  <text x="460" y="447" xml:space="preserve"><tspan class="key">Followers</tspan><tspan class="dots"> ...................................... </tspan><tspan class="value">4</tspan></text>
 </svg>

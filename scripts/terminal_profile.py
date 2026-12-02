@@ -1,4 +1,4 @@
-"""Render the README's terminal profile using a checked-in ASCII portrait."""
+"""Render the desktop and mobile Neofetch-style README cards."""
 
 from __future__ import annotations
 
@@ -6,78 +6,96 @@ from html import escape
 from pathlib import Path
 
 PORTRAIT_PATH = Path(__file__).resolve().parent.parent / "assets" / "profile-portrait.txt"
-
-
-def text(x: int, y: int, content: str, css_class: str) -> str:
-    return f'<text x="{x}" y="{y}" class="{css_class}">{escape(content)}</text>'
+COLUMNS = 50
 
 
 def portrait(x: int, y: int, size: float, leading: float) -> str:
-    lines = PORTRAIT_PATH.read_text(encoding="utf-8").splitlines()
+    lines = PORTRAIT_PATH.read_text(encoding="utf-8").strip("\n").splitlines()
     rows = [
         f'<tspan x="{x}" y="{y + index * leading:.1f}">{escape(line)}</tspan>'
         for index, line in enumerate(lines)
     ]
     return (
-        f'<text class="portrait" font-size="{size}" xml:space="preserve">'
+        f'<text class="portrait" style="font-size: {size}px" xml:space="preserve">'
         + "".join(rows)
         + "</text>"
     )
 
 
+def section(x: int, y: int, title: str, glyph_width: float) -> str:
+    left = x + (len(title) + 2) * glyph_width
+    right = x + COLUMNS * glyph_width
+    return (
+        f'<text x="{x}" y="{y}" class="heading">{escape(title)}</text>'
+        f'<path d="M{left:.1f} {y - 5}H{right:.1f}" class="rule"/>'
+    )
+
+
+def field(x: int, y: int, key: str, value: str) -> str:
+    dots = "." * (COLUMNS - len(key) - len(value) - 2)
+    return (
+        f'<text x="{x}" y="{y}" xml:space="preserve">'
+        f'<tspan class="key">{escape(key)}</tspan>'
+        f'<tspan class="dots"> {dots} </tspan>'
+        f'<tspan class="value">{escape(value)}</tspan></text>'
+    )
+
+
 def terminal_card(repos: int, stars: int, followers: int, *, compact: bool = False) -> str:
-    width, height = (400, 366) if compact else (800, 322)
-    activity = f"{repos:,} projects  ·  {stars:,} stars  ·  {followers:,} followers"
+    groups = (
+        ("shilongWang1107", (
+            ("Name", "Shilong Wang"),
+            ("Role", "Ph.D. student"),
+            ("University", "Yunnan University"),
+            ("Tools", "Python, PyTorch, NumPy, LaTeX, Git"),
+        )),
+        ("Research", (
+            ("Focus", "Spatial transcriptomics"),
+            ("Focus.ML", "Cross-modal analysis / Few-shot learning"),
+            ("Paper", "StyleDecon / AAAI 2027"),
+        )),
+        ("Contact", (
+            ("Website", "shilongwang1107.github.io"),
+            ("Email", "wangshilong001107@outlook.com"),
+        )),
+        ("GitHub Stats", (
+            ("Source repos", f"{repos:,}"),
+            ("Stars", f"{stars:,}"),
+            ("Followers", f"{followers:,}"),
+        )),
+    )
     if compact:
-        body = [
-            portrait(24, 60, 6.9, 5.0),
-            text(186, 84, "Shilong Wang", "name"),
-            text(186, 108, "Ph.D. student", "value"),
-            text(186, 129, "Yunnan University", "value"),
-            text(186, 161, "Research", "label"),
-            text(186, 183, "Spatial transcriptomics", "value"),
-            text(186, 204, "Cross-modal analysis", "value"),
-            '<path d="M24 234H376" class="rule"/>',
-            text(24, 260, "Toolchain", "label"),
-            text(24, 281, "Python / PyTorch / NumPy / LaTeX / Git", "value"),
-            text(24, 316, "GitHub", "label"),
-            text(24, 338, activity, "value"),
-        ]
+        width, height = 430, 642
+        x, y, size, step, gap = 22, 281, 12.6, 20, 14
+        art = portrait(87, 27, 9.8, 10)
     else:
-        body = [
-            portrait(29, 61, 10.6, 7.05),
-            '<path d="M256 62V293 M284 125H770 M284 257H770" class="rule"/>',
-            text(284, 85, "Shilong Wang", "name"),
-            text(284, 109, "Ph.D. student · Yunnan University", "value"),
-            text(284, 152, "Research", "label"),
-            text(389, 152, "Spatial transcriptomics / Cross-modal analysis", "value"),
-            text(389, 174, "Few-shot class-incremental learning", "value"),
-            text(284, 203, "Toolchain", "label"),
-            text(389, 203, "Python / PyTorch / NumPy / LaTeX / Git", "value"),
-            text(284, 232, "Paper", "label"),
-            text(389, 232, "StyleDecon · AAAI 2027", "value"),
-            text(284, 284, "GitHub", "label"),
-            text(389, 284, activity, "value"),
-        ]
-    name_size = 22 if compact else 29
-    text_size = 13 if compact else 14
+        width, height = 985, 488
+        x, y, size, step, gap = 460, 39, 15.8, 24, 16
+        art = portrait(28, 40, 15.5, 18.6)
+
+    body = [art]
+    for title, fields in groups:
+        body.append(section(x, y, title, size * .6))
+        for key, value in fields:
+            y += step
+            body.append(field(x, y, key, value))
+        y += step + gap
+
     body_markup = "\n  ".join(body)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
   <title id="title">Shilong Wang’s terminal profile</title>
-  <desc id="desc">ASCII portrait of Shilong Wang, Ph.D. student at Yunnan University. Research includes spatial transcriptomics and cross-modal analysis. GitHub activity for public, non-fork repositories: {repos:,} projects, {stars:,} stars, and {followers:,} followers.</desc>
+  <desc id="desc">ASCII portrait of Shilong Wang, Ph.D. student at Yunnan University. GitHub activity for public, non-fork repositories: {repos:,} projects, {stars:,} stars, and {followers:,} followers.</desc>
   <style>
-    text {{ font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }}
-    .name {{ font-size: {name_size}px; font-weight: 600; fill: #f0f6fc; }}
-    .value {{ font-size: {text_size}px; fill: #ccd9e5; white-space: pre; }}
-    .label {{ font-size: {text_size}px; fill: #edbc8d; }}
-    .prompt {{ font-size: 13px; fill: #96ddc6; }}
-    .portrait {{ fill: #87bdba; }}
-    .rule {{ fill: none; stroke: #2b3d49; }}
+    text {{ font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }}
+    text {{ font-size: {size}px; }}
+    .portrait {{ fill: #cdd5e0; }}
+    .heading {{ fill: #dce3ec; font-weight: 600; }}
+    .key {{ fill: #edaa70; }}
+    .value {{ fill: #bbd8f2; }}
+    .dots {{ fill: #748496; }}
+    .rule {{ fill: none; stroke: #738497; stroke-width: 1; }}
   </style>
-  <rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="11" fill="#101820" stroke="#344451"/>
-  <path d="M12 1H{width - 12}Q{width - 1} 1 {width - 1} 12V39H1V12Q1 1 12 1Z" fill="#18232d"/>
-  <path d="M1 39.5H{width - 1}" class="rule"/>
-  {text(23, 25, "shilong@research:~$ profile", "prompt")}
+  <rect width="{width}" height="{height}" rx="13" fill="#191f27"/>
   {body_markup}
 </svg>
 '''
