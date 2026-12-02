@@ -1,3 +1,5 @@
+![Spatial transcriptomics cover illustration with teal and coral cell neighborhoods](assets/spatial-transcriptomics-cover.webp)
+
 # Shilong Wang
 
 Ph.D. student in Computer Science and Technology at Yunnan University.
