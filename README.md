@@ -1,7 +1,4 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/profile-terminal-compact.svg">
-  <img src="assets/profile-terminal.svg" alt="Terminal profile for Shilong Wang, with an ASCII portrait, research interests, tools, and public GitHub statistics">
-</picture>
+
 
 # I‘m Shilong Wang
 
