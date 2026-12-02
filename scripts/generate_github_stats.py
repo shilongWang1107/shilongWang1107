@@ -11,6 +11,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+from terminal_profile import terminal_card
+
 
 API_ROOT = "https://api.github.com"
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "assets"
@@ -144,6 +146,14 @@ def main() -> int:
 
     write_if_changed(OUTPUT_DIR / "github-activity.svg", activity_card(profile, repositories))
     write_if_changed(OUTPUT_DIR / "top-languages.svg", languages_card(languages))
+
+    stats = (
+        len(repositories),
+        sum(repo.get("stargazers_count", 0) for repo in repositories),
+        profile.get("followers", 0),
+    )
+    write_if_changed(OUTPUT_DIR / "profile-terminal.svg", terminal_card(*stats))
+    write_if_changed(OUTPUT_DIR / "profile-terminal-compact.svg", terminal_card(*stats, compact=True))
     return 0
 
 

@@ -1,3 +1,8 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/profile-terminal-compact.svg">
+  <img src="assets/profile-terminal.svg" alt="Terminal profile for Shilong Wang, with an ASCII portrait, research interests, tools, and public GitHub statistics">
+</picture>
+
 # I‘m Shilong Wang
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/) [![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/) [![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)](https://www.latex-project.org/) [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)

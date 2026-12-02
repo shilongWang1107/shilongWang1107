@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="322" viewBox="0 0 800 322" role="img" aria-labelledby="title desc">
+  <title id="title">Shilong Wang’s terminal profile</title>
+  <desc id="desc">ASCII portrait of Shilong Wang, Ph.D. student at Yunnan University. Research includes spatial transcriptomics and cross-modal analysis. GitHub activity for public, non-fork repositories: 11 projects, 53 stars, and 4 followers.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
+    .name { font-size: 29px; font-weight: 600; fill: #f0f6fc; }
+    .value { font-size: 14px; fill: #ccd9e5; white-space: pre; }
+    .label { font-size: 14px; fill: #edbc8d; }
+    .prompt { font-size: 13px; fill: #96ddc6; }
+    .portrait { fill: #87bdba; }
+    .rule { fill: none; stroke: #2b3d49; }
+  </style>
+  <rect x=".5" y=".5" width="799" height="321" rx="11" fill="#101820" stroke="#344451"/>
+  <path d="M12 1H788Q799 1 799 12V39H1V12Q1 1 12 1Z" fill="#18232d"/>
+  <path d="M1 39.5H799" class="rule"/>
+  <text x="23" y="25" class="prompt">shilong@research:~$ profile</text>
+  <text class="portrait" font-size="10.6" xml:space="preserve"><tspan x="29" y="61.0">             .......</tspan><tspan x="29" y="68.0">           ... .. . ....</tspan><tspan x="29" y="75.1">          ..........    .</tspan><tspan x="29" y="82.2">         .............   .</tspan><tspan x="29" y="89.2">        ...::.........:....</tspan><tspan x="29" y="96.2">       ..::++:::::::;;==:...</tspan><tspan x="29" y="103.3">       :::=ox=+++=+*x**o=:..</tspan><tspan x="29" y="110.3">       :.:*xxxxoxx%%xxxo*=.</tspan><tspan x="29" y="117.4">        :+o*ox%#%%%%%xooo*:</tspan><tspan x="29" y="124.4">        ;o*+*oox##%xo**+*o:</tspan><tspan x="29" y="131.5">       *=xoxxxxx%%%xxxxxoo;+</tspan><tspan x="29" y="138.6">       o*xxo*;o%%%%%*=ooxx+o</tspan><tspan x="29" y="145.6">       xoxxx%%%%x%x%%%%xxxox</tspan><tspan x="29" y="152.6">       xox%%###%x%x%###%%ooo</tspan><tspan x="29" y="159.7">       oox%%###x%%xx###%%oo</tspan><tspan x="29" y="166.8">        xo%%##%xx%xx%##%xoo</tspan><tspan x="29" y="173.8">         ox%##%xx%x%%%%%xo</tspan><tspan x="29" y="180.8">         ox%%%%%%%xxx%%%xo</tspan><tspan x="29" y="187.9">          x%%%xooo**x%%%x</tspan><tspan x="29" y="194.9">          oxx%%x%%%%%%%xo</tspan><tspan x="29" y="202.0">           oxx%%%%%%%%xo*</tspan><tspan x="29" y="209.0">           o*o%%%%%%%oooo</tspan><tspan x="29" y="216.1">           oo*oxx%%xooxx%</tspan><tspan x="29" y="223.2">           oooo**oooox%%</tspan><tspan x="29" y="230.2">****oooooooxoxxx%%xx%%##%%%xxooooo*</tspan><tspan x="29" y="237.2">***ooooooxox%oxx%%%%#####%%%%%xoo**</tspan><tspan x="29" y="244.3">****oooxxxox%#xxx%#######%%#%%%%xoo</tspan><tspan x="29" y="251.3">**ooxxxxxxxx%*===x@#####%%#%%%%%%%%</tspan><tspan x="29" y="258.4">oxxxxxxxxxxo;..:::+#####%##%%%%%%%%</tspan><tspan x="29" y="265.4">xxxxxxxx%xo++;::::=o%##%#####%%%%%%</tspan><tspan x="29" y="272.5">xxxxx%x%%xxxx=::;x%%x%%######%%%%%%</tspan><tspan x="29" y="279.5">x%%x%%x%%%%%x;..*#%######%##%%%%%%%</tspan><tspan x="29" y="286.6">xxx%%x%%%%%%+.::=%%%###%%#%%#%%%#%%</tspan><tspan x="29" y="293.6">xx%%%x%%%%%x::::;%%#%%%%#%%%%%%#%%%</tspan></text>
+  <path d="M256 62V293 M284 125H770 M284 257H770" class="rule"/>
+  <text x="284" y="85" class="name">Shilong Wang</text>
+  <text x="284" y="109" class="value">Ph.D. student · Yunnan University</text>
+  <text x="284" y="152" class="label">Research</text>
+  <text x="389" y="152" class="value">Spatial transcriptomics / Cross-modal analysis</text>
+  <text x="389" y="174" class="value">Few-shot class-incremental learning</text>
+  <text x="284" y="203" class="label">Toolchain</text>
+  <text x="389" y="203" class="value">Python / PyTorch / NumPy / LaTeX / Git</text>
+  <text x="284" y="232" class="label">Paper</text>
+  <text x="389" y="232" class="value">StyleDecon · AAAI 2027</text>
+  <text x="284" y="284" class="label">GitHub</text>
+  <text x="389" y="284" class="value">11 projects  ·  53 stars  ·  4 followers</text>
+</svg>

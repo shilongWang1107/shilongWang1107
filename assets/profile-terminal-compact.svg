@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="366" viewBox="0 0 400 366" role="img" aria-labelledby="title desc">
+  <title id="title">Shilong Wang’s terminal profile</title>
+  <desc id="desc">ASCII portrait of Shilong Wang, Ph.D. student at Yunnan University. Research includes spatial transcriptomics and cross-modal analysis. GitHub activity for public, non-fork repositories: 11 projects, 53 stars, and 4 followers.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
+    .name { font-size: 22px; font-weight: 600; fill: #f0f6fc; }
+    .value { font-size: 13px; fill: #ccd9e5; white-space: pre; }
+    .label { font-size: 13px; fill: #edbc8d; }
+    .prompt { font-size: 13px; fill: #96ddc6; }
+    .portrait { fill: #87bdba; }
+    .rule { fill: none; stroke: #2b3d49; }
+  </style>
+  <rect x=".5" y=".5" width="399" height="365" rx="11" fill="#101820" stroke="#344451"/>
+  <path d="M12 1H388Q399 1 399 12V39H1V12Q1 1 12 1Z" fill="#18232d"/>
+  <path d="M1 39.5H399" class="rule"/>
+  <text x="23" y="25" class="prompt">shilong@research:~$ profile</text>
+  <text class="portrait" font-size="6.9" xml:space="preserve"><tspan x="24" y="60.0">             .......</tspan><tspan x="24" y="65.0">           ... .. . ....</tspan><tspan x="24" y="70.0">          ..........    .</tspan><tspan x="24" y="75.0">         .............   .</tspan><tspan x="24" y="80.0">        ...::.........:....</tspan><tspan x="24" y="85.0">       ..::++:::::::;;==:...</tspan><tspan x="24" y="90.0">       :::=ox=+++=+*x**o=:..</tspan><tspan x="24" y="95.0">       :.:*xxxxoxx%%xxxo*=.</tspan><tspan x="24" y="100.0">        :+o*ox%#%%%%%xooo*:</tspan><tspan x="24" y="105.0">        ;o*+*oox##%xo**+*o:</tspan><tspan x="24" y="110.0">       *=xoxxxxx%%%xxxxxoo;+</tspan><tspan x="24" y="115.0">       o*xxo*;o%%%%%*=ooxx+o</tspan><tspan x="24" y="120.0">       xoxxx%%%%x%x%%%%xxxox</tspan><tspan x="24" y="125.0">       xox%%###%x%x%###%%ooo</tspan><tspan x="24" y="130.0">       oox%%###x%%xx###%%oo</tspan><tspan x="24" y="135.0">        xo%%##%xx%xx%##%xoo</tspan><tspan x="24" y="140.0">         ox%##%xx%x%%%%%xo</tspan><tspan x="24" y="145.0">         ox%%%%%%%xxx%%%xo</tspan><tspan x="24" y="150.0">          x%%%xooo**x%%%x</tspan><tspan x="24" y="155.0">          oxx%%x%%%%%%%xo</tspan><tspan x="24" y="160.0">           oxx%%%%%%%%xo*</tspan><tspan x="24" y="165.0">           o*o%%%%%%%oooo</tspan><tspan x="24" y="170.0">           oo*oxx%%xooxx%</tspan><tspan x="24" y="175.0">           oooo**oooox%%</tspan><tspan x="24" y="180.0">****oooooooxoxxx%%xx%%##%%%xxooooo*</tspan><tspan x="24" y="185.0">***ooooooxox%oxx%%%%#####%%%%%xoo**</tspan><tspan x="24" y="190.0">****oooxxxox%#xxx%#######%%#%%%%xoo</tspan><tspan x="24" y="195.0">**ooxxxxxxxx%*===x@#####%%#%%%%%%%%</tspan><tspan x="24" y="200.0">oxxxxxxxxxxo;..:::+#####%##%%%%%%%%</tspan><tspan x="24" y="205.0">xxxxxxxx%xo++;::::=o%##%#####%%%%%%</tspan><tspan x="24" y="210.0">xxxxx%x%%xxxx=::;x%%x%%######%%%%%%</tspan><tspan x="24" y="215.0">x%%x%%x%%%%%x;..*#%######%##%%%%%%%</tspan><tspan x="24" y="220.0">xxx%%x%%%%%%+.::=%%%###%%#%%#%%%#%%</tspan><tspan x="24" y="225.0">xx%%%x%%%%%x::::;%%#%%%%#%%%%%%#%%%</tspan></text>
+  <text x="186" y="84" class="name">Shilong Wang</text>
+  <text x="186" y="108" class="value">Ph.D. student</text>
+  <text x="186" y="129" class="value">Yunnan University</text>
+  <text x="186" y="161" class="label">Research</text>
+  <text x="186" y="183" class="value">Spatial transcriptomics</text>
+  <text x="186" y="204" class="value">Cross-modal analysis</text>
+  <path d="M24 234H376" class="rule"/>
+  <text x="24" y="260" class="label">Toolchain</text>
+  <text x="24" y="281" class="value">Python / PyTorch / NumPy / LaTeX / Git</text>
+  <text x="24" y="316" class="label">GitHub</text>
+  <text x="24" y="338" class="value">11 projects  ·  53 stars  ·  4 followers</text>
+</svg>
