@@ -67,11 +67,11 @@ def terminal_card(repos: int, stars: int, followers: int, *, compact: bool = Fal
     if compact:
         width, height = 430, 642
         x, y, size, step, gap = 22, 281, 12.6, 20, 14
-        art = portrait(87, 27, 9.8, 10)
+        art = portrait(115, 24, 3.85, 3.75)
     else:
         width, height = 985, 488
         x, y, size, step, gap = 460, 39, 15.8, 24, 16
-        art = portrait(28, 40, 15.5, 18.6)
+        art = portrait(61, 27, 6.52, 6.85)
 
     body = [art]
     for title, fields in groups:
